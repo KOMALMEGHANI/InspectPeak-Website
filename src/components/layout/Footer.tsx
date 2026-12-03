@@ -1,8 +1,17 @@
 import { Link } from "@tanstack/react-router";
-import { Facebook, Instagram, Linkedin, Mail, MapPin, Phone, Youtube } from "lucide-react";
+import {
+  Facebook,
+  Instagram,
+  Linkedin,
+  Mail,
+  MapPin,
+  MessageCircle,
+  Phone,
+  Youtube,
+} from "lucide-react";
 import { Logo } from "@/components/Logo";
 import { services } from "@/lib/services-data";
-import { siteConfig } from "@/lib/site-config";
+import { siteConfig, whatsappLink } from "@/lib/site-config";
 
 const quickLinks = [
   { label: "Home", to: "/" },
@@ -96,6 +105,17 @@ export function Footer() {
                 <Phone className="mt-0.5 h-4 w-4 shrink-0 text-amber" />
                 <a href={siteConfig.phoneHref} className="transition-colors hover:text-white">
                   {siteConfig.phone}
+                </a>
+              </li>
+              <li className="flex items-start gap-2.5">
+                <MessageCircle className="mt-0.5 h-4 w-4 shrink-0 text-amber" />
+                <a
+                  href={whatsappLink()}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="transition-colors hover:text-white"
+                >
+                  {siteConfig.whatsappDisplay} (WhatsApp)
                 </a>
               </li>
               <li className="flex items-start gap-2.5">

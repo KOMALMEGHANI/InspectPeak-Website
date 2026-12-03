@@ -25,7 +25,7 @@ import { CTASection } from "@/components/CTASection";
 import { inspectionServices } from "@/lib/services-data";
 import { galleryItems } from "@/lib/gallery-data";
 import { faqs } from "@/lib/faqs";
-import { siteConfig } from "@/lib/site-config";
+import { siteConfig, whatsappLink } from "@/lib/site-config";
 
 export const Route = createFileRoute("/")({
   staticData: { sitemap: true },
@@ -499,7 +499,7 @@ function HomePage() {
           title="Book Your Inspection Today"
           description="Share your property details and preferred date — we'll confirm the slot and scope before the visit."
           secondaryLabel="Chat on WhatsApp"
-          secondaryTo="/contact"
+          secondaryHref={whatsappLink()}
         />
       </div>
     </>

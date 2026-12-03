@@ -1,13 +1,13 @@
 import { useState } from "react";
 import { createFileRoute } from "@tanstack/react-router";
-import { Mail, MapPin, Phone } from "lucide-react";
+import { Mail, MapPin, MessageCircle, Phone } from "lucide-react";
 import { ContactForm } from "@/components/ContactForm";
 import { SectionHeading } from "@/components/SectionHeading";
 import { Reveal } from "@/components/Reveal";
 import { CTASection } from "@/components/CTASection";
 import { FaqAccordion } from "@/components/FaqAccordion";
 import { faqs } from "@/lib/faqs";
-import { siteConfig } from "@/lib/site-config";
+import { siteConfig, whatsappLink } from "@/lib/site-config";
 import { cn } from "@/lib/utils";
 
 export const Route = createFileRoute("/contact")({
@@ -47,6 +47,13 @@ const contactItems = [
     value: siteConfig.phone,
     href: siteConfig.phoneHref,
     external: false,
+  },
+  {
+    Icon: MessageCircle,
+    label: "WhatsApp",
+    value: siteConfig.whatsappDisplay,
+    href: whatsappLink(),
+    external: true,
   },
   {
     Icon: Mail,

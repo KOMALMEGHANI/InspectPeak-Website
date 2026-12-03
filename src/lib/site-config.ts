@@ -13,12 +13,10 @@ export const siteConfig = {
     "Professional home inspection and building inspection services in Bhopal & Indore, Madhya Pradesh — pre-purchase inspections, structural assessments, waterproofing checks and snagging reports.",
 
   /**
-   * WhatsApp: digits only, with country code, e.g. "919876543210".
-   * The published phone number (0755 4328447) is a landline and cannot be
-   * used on WhatsApp, so the button keeps this placeholder until a WhatsApp
-   * mobile number is provided — clicking shows a polite notice meanwhile.
+   * WhatsApp: digits only, with country code, e.g. "919993245588".
    */
-  whatsappNumber: "91XXXXXXXXXX",
+  whatsappNumber: "919993245588",
+  whatsappDisplay: "+91 99932 45588",
   whatsappDefaultMessage: "Hello INSPECTPEAK, I would like to enquire about a home inspection.",
 
   // Confirmed contact details — display exactly.

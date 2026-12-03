@@ -11,6 +11,7 @@ type CTASectionProps = {
   primaryTo?: string;
   secondaryLabel?: string;
   secondaryTo?: string;
+  secondaryHref?: string;
   className?: string;
 };
 
@@ -22,6 +23,7 @@ export function CTASection({
   primaryTo = "/contact",
   secondaryLabel = "Explore Our Services",
   secondaryTo = "/about",
+  secondaryHref,
   className,
 }: CTASectionProps) {
   return (
@@ -43,7 +45,13 @@ export function CTASection({
               asChild
               className="border-white/30 bg-transparent text-white hover:bg-white/10 hover:text-white"
             >
-              <Link to={secondaryTo}>{secondaryLabel}</Link>
+              {secondaryHref ? (
+                <a href={secondaryHref} target="_blank" rel="noopener noreferrer">
+                  {secondaryLabel}
+                </a>
+              ) : (
+                <Link to={secondaryTo}>{secondaryLabel}</Link>
+              )}
             </Button>
           )}
         </div>
